@@ -49,7 +49,6 @@
         item.enName,
         item.categoryLabel,
         item.tagline,
-        item.number,
         ...item.specs.map((s) => s.value)
       ]
         .join(' ')
@@ -78,7 +77,6 @@
       <a href="#/product/${escapeHtml(product.id)}" class="product-card" data-product-id="${escapeHtml(product.id)}">
         <div class="card-media">
           <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy" />
-          <span class="card-number">NO. ${escapeHtml(product.number)}</span>
           <span class="card-cta-pill">상세 보기 →</span>
         </div>
         <div class="card-meta-row">
@@ -124,7 +122,6 @@
       .map(
         (item) => `
           <a href="#/product/${escapeHtml(item.id)}" class="quick-index-item">
-            <span class="quick-index-num">${escapeHtml(item.number)}</span>
             <span class="quick-index-name">${escapeHtml(item.name)}</span>
             <span class="quick-index-cat">${escapeHtml(item.categoryLabel)}</span>
           </a>
@@ -156,7 +153,6 @@
             </div>
             <div class="hero-stat-note">
               <span>카탈로그 열람 전용 (쇼케이스)</span>
-              <span>NO. 01 — NO. ${String(products.length).padStart(2, '0')}</span>
             </div>
           </div>
         </div>
@@ -423,7 +419,6 @@
             <div class="detail-content">
               <div class="detail-info-header">
                 <div class="detail-tag-row">
-                  <span class="detail-code">NO. ${escapeHtml(product.number)}</span>
                   <span class="detail-cat-pill">${escapeHtml(product.categoryLabel)}</span>
                 </div>
                 <h1 class="detail-title">${escapeHtml(product.name)}</h1>
@@ -456,11 +451,11 @@
 
           <nav class="detail-pager" aria-label="이전 및 다음 제품">
             <a href="#/product/${escapeHtml(prevProduct.id)}" class="pager-link">
-              <span class="pager-dir">← Previous · NO. ${escapeHtml(prevProduct.number)}</span>
+              <span class="pager-dir">← Previous</span>
               <span class="pager-name">${escapeHtml(prevProduct.name)}</span>
             </a>
             <a href="#/product/${escapeHtml(nextProduct.id)}" class="pager-link is-next">
-              <span class="pager-dir">Next · NO. ${escapeHtml(nextProduct.number)} →</span>
+              <span class="pager-dir">Next →</span>
               <span class="pager-name">${escapeHtml(nextProduct.name)}</span>
             </a>
           </nav>
