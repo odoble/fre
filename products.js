@@ -21,8 +21,8 @@ window.PRODUCTS = [
     category: 'lighting',
     categoryLabel: '자동핀',
     tagline: '아노다이징 알루미늄 바디와 부드러운 반구형 쉐이드의 무선 조명',
-    image: 'product-01.svg',
-    images: ['product-01.svg'],
+    image: 'product-01.jpeg',
+    images: ['product-01.jpeg'],
     finishes: [
       { name: '실버 알루미늄', hex: '#D4D3CE' },
       { name: '차콜 블랙', hex: '#2B2B29' },
@@ -54,8 +54,8 @@ window.PRODUCTS = [
     category: 'lighting',
     categoryLabel: '자동핀',
     tagline: '초슬림 브러시드 스틸 바가 선명한 집중광을 비추는 건축적 데스크 램프',
-    image: 'product-02.svg',
-    images: ['product-02.svg'],
+    image: 'product-02.jpeg',
+    images: ['product-02.jpeg'],
     finishes: [
       { name: '브러시드 스틸', hex: '#B9B9B4' },
       { name: '매트 흑연', hex: '#383836' }
@@ -86,8 +86,8 @@ window.PRODUCTS = [
     category: 'lighting',
     categoryLabel: '자동핀',
     tagline: '반투명 오팔 글라스가 공간 전체를 은은하게 채우는 구형 무드 오브제',
-    image: 'product-03.svg',
-    images: ['product-03.svg'],
+    image: 'product-03.jpeg',
+    images: ['product-03.jpeg'],
     finishes: [
       { name: '오팔 화이트 / 다크 베이스', hex: '#EDEBE6' },
       { name: '스모크 글라스 / 브라스 베이스', hex: '#A79E93' }
@@ -118,8 +118,8 @@ window.PRODUCTS = [
     category: 'audio-tech',
     categoryLabel: '바나나핀',
     tagline: '우븐 패브릭과 월넛 다이얼이 어우러진 360도 무지향성 사운드 오브제',
-    image: 'product-04.svg',
-    images: ['product-04.svg'],
+    image: 'product-04.jpeg',
+    images: ['product-04.jpeg'],
     finishes: [
       { name: '차콜 패브릭 / 월넛', hex: '#3D3B38' },
       { name: '샌드 그레이 / 오크', hex: '#B9B3A9' }
@@ -151,8 +151,8 @@ window.PRODUCTS = [
     category: 'audio-tech',
     categoryLabel: '바나나핀',
     tagline: '정밀 가공된 스테인리스 스틸 베젤을 돌려 시간을 맞추는 집중 타이머',
-    image: 'product-05.svg',
-    images: ['product-05.svg'],
+    image: 'product-05.jpeg',
+    images: ['product-05.jpeg'],
     finishes: [
       { name: '스테인리스 실버', hex: '#C5C6C2' },
       { name: '건메탈 티타늄', hex: '#5A5B58' }
@@ -184,8 +184,8 @@ window.PRODUCTS = [
     category: 'audio-tech',
     categoryLabel: '바나나핀',
     tagline: '통알루미늄 CNC 절삭으로 완성한 안정적인 각도의 무선 충전 스탠드',
-    image: 'product-06.svg',
-    images: ['product-06.svg'],
+    image: 'product-06.jpeg',
+    images: ['product-06.jpeg'],
     finishes: [
       { name: '내추럴 실버', hex: '#D8D8D4' },
       { name: '스페이스 그레이', hex: '#636462' }
@@ -217,8 +217,8 @@ window.PRODUCTS = [
     category: 'desk',
     categoryLabel: '집게핀',
     tagline: '사용자의 손길과 시간의 흐름에 따라 깊은 에이징이 더해지는 황동 필기구',
-    image: 'product-07.svg',
-    images: ['product-07.svg'],
+    image: 'product-07.jpeg',
+    images: ['product-07.jpeg'],
     finishes: [
       { name: '로우 브라스 (무도금)', hex: '#C7A961' },
       { name: '브러시드 브론즈', hex: '#8F764A' }
@@ -250,8 +250,8 @@ window.PRODUCTS = [
     category: 'desk',
     categoryLabel: '집게핀',
     tagline: '이탈리아 베지터블 가죽을 몰딩 성형한 절제된 곡선의 소품 트레이',
-    image: 'product-08.svg',
-    images: ['product-08.svg'],
+    image: 'product-08.jpeg',
+    images: ['product-08.jpeg'],
     finishes: [
       { name: '탠 카멜', hex: '#A9784E' },
       { name: '에스프레소 브라운', hex: '#4B362A' },
@@ -283,8 +283,8 @@ window.PRODUCTS = [
     category: 'desk',
     categoryLabel: '집게핀',
     tagline: '초침 소리 없는 스윕 무브먼트와 군더더기 없는 다이얼의 미니멀 탁상시계',
-    image: 'product-09.svg',
-    images: ['product-09.svg'],
+    image: 'product-09.jpeg',
+    images: ['product-09.jpeg'],
     finishes: [
       { name: '매트 블랙 / 오프화이트', hex: '#262624' },
       { name: '실버 알루미늄 / 화이트', hex: '#DCDCD7' }
