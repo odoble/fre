@@ -136,12 +136,8 @@
       <section class="hero">
         <div class="container hero-grid">
           <div>
-            <div class="hero-eyebrow">2026 PRODUCT ARCHIVE</div>
-            <h1 class="hero-title">사물의 비례와 물성을 기록하는<br />디자인 오브제 컬렉션</h1>
-            <p class="hero-desc">
-              조명부터 오디오, 데스크 툴, 리빙 오브제까지. baaglebaagle의 모든 제품은 불필요한 장식을 덜어내고
-              오래도록 곁에 둘 수 있는 소재와 정직한 디테일에 집중했습니다. 각 제품을 클릭해 상세 사양과 디자인 스토리를 확인하세요.
-            </p>
+            <div class="hero-eyebrow">✦ ✧ ✦</div>
+            <h1 class="hero-title">바글바글 baaglebaagle<br />Made In Korea</h1>
             <div class="hero-actions">
               <button type="button" class="btn-primary" id="scrollToCatalogBtn">전체 제품 바로 보기 ↓</button>
               <button type="button" class="btn-outline" id="toggleQuickIndexBtn" aria-expanded="${state.indexOpen ? 'true' : 'false'}">
@@ -436,23 +432,10 @@
               </div>
 
               <div class="detail-block">
-                <h2 class="detail-block-title">Overview &amp; Design Story</h2>
-                <p class="detail-description">${escapeHtml(product.description)}</p>
-                <div class="detail-note-box">${escapeHtml(product.designNote)}</div>
-              </div>
-
-              <div class="detail-block">
                 <h2 class="detail-block-title">Color &amp; Material Finish</h2>
                 <div class="finish-selector" id="finishSelector">
                   ${finishesHtml}
                 </div>
-              </div>
-
-              <div class="detail-block">
-                <h2 class="detail-block-title">Key Highlights</h2>
-                <ul class="feature-list">
-                  ${featuresHtml}
-                </ul>
               </div>
 
               <div class="detail-block">
