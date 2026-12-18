@@ -15,8 +15,7 @@
 
   const state = {
     category: 'all',
-    search: '',
-    indexOpen: false
+    search: ''
   };
 
   if (countBadge) {
@@ -118,29 +117,12 @@
           </div>
         `;
 
-    const quickIndexLinksHtml = products
-      .map(
-        (item) => `
-          <a href="#/product/${escapeHtml(item.id)}" class="quick-index-item">
-            <span class="quick-index-name">${escapeHtml(item.name)}</span>
-            <span class="quick-index-cat">${escapeHtml(item.categoryLabel)}</span>
-          </a>
-        `
-      )
-      .join('');
-
     appEl.innerHTML = `
       <section class="hero">
         <div class="container hero-grid">
           <div>
             <div class="hero-eyebrow">✦ ✧ ✦</div>
             <h1 class="hero-title">바글바글 baaglebaagle<br />Made In Korea</h1>
-            <div class="hero-actions">
-              <button type="button" class="btn-primary" id="scrollToCatalogBtn">전체 제품 바로 보기 ↓</button>
-              <button type="button" class="btn-outline" id="toggleQuickIndexBtn" aria-expanded="${state.indexOpen ? 'true' : 'false'}">
-                ${state.indexOpen ? '빠른 링크 목록 닫기 ×' : `전체 ${products.length}종 빠른 바로가기`}
-              </button>
-            </div>
           </div>
           <div class="hero-meta-card" aria-label="컬렉션 요약">
             <div>
@@ -153,16 +135,6 @@
             </div>
             <div class="hero-stat-note">
               <span>카탈로그 열람 전용 (쇼케이스)</span>
-            </div>
-          </div>
-        </div>
-        <div class="container">
-          <div class="quick-index-panel ${state.indexOpen ? 'is-open' : ''}" id="quickIndexPanel" aria-label="전체 제품 빠른 바로가기">
-            <div class="quick-index-header">
-              <span>DIRECT PRODUCT LINKS · 클릭 시 해당 제품 상세 페이지로 바로 이동합니다</span>
-            </div>
-            <div class="quick-index-grid">
-              ${quickIndexLinksHtml}
             </div>
           </div>
         </div>
@@ -240,29 +212,6 @@
         renderCatalogPage();
       });
     }
-
-    const scrollToCatalogBtn = document.getElementById('scrollToCatalogBtn');
-    if (scrollToCatalogBtn) {
-      scrollToCatalogBtn.addEventListener('click', () => {
-        const target = document.getElementById('catalogSection');
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      });
-    }
-
-    const toggleQuickIndexBtn = document.getElementById('toggleQuickIndexBtn');
-    const quickIndexPanel = document.getElementById('quickIndexPanel');
-    if (toggleQuickIndexBtn && quickIndexPanel) {
-      toggleQuickIndexBtn.addEventListener('click', () => {
-        state.indexOpen = !state.indexOpen;
-        quickIndexPanel.classList.toggle('is-open', state.indexOpen);
-        toggleQuickIndexBtn.setAttribute('aria-expanded', state.indexOpen ? 'true' : 'false');
-        toggleQuickIndexBtn.textContent = state.indexOpen
-          ? '빠른 링크 목록 닫기 ×'
-          : `전체 ${products.length}종 빠른 바로가기`;
-      });
-    }
   }
 
   function bindCatalogEvents() {
@@ -303,29 +252,6 @@
         state.search = '';
         window.location.hash = '#/';
         renderCatalogPage();
-      });
-    }
-
-    const scrollToCatalogBtn = document.getElementById('scrollToCatalogBtn');
-    if (scrollToCatalogBtn) {
-      scrollToCatalogBtn.addEventListener('click', () => {
-        const target = document.getElementById('catalogSection');
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      });
-    }
-
-    const toggleQuickIndexBtn = document.getElementById('toggleQuickIndexBtn');
-    const quickIndexPanel = document.getElementById('quickIndexPanel');
-    if (toggleQuickIndexBtn && quickIndexPanel) {
-      toggleQuickIndexBtn.addEventListener('click', () => {
-        state.indexOpen = !state.indexOpen;
-        quickIndexPanel.classList.toggle('is-open', state.indexOpen);
-        toggleQuickIndexBtn.setAttribute('aria-expanded', state.indexOpen ? 'true' : 'false');
-        toggleQuickIndexBtn.textContent = state.indexOpen
-          ? '빠른 링크 목록 닫기 ×'
-          : `전체 ${products.length}종 빠른 바로가기`;
       });
     }
   }
@@ -423,7 +349,7 @@
                 </div>
                 <h1 class="detail-title">${escapeHtml(product.name)}</h1>
                 <div class="detail-en-title">${escapeHtml(product.enName)}</div>
-                <p class="detail-tagline">${escapeHtml(product.tagline)}</p>
+                <p class="detail-tagline">✦ ✧ ✦</p>
               </div>
 
               <div class="detail-block">
@@ -443,7 +369,7 @@
               </div>
 
               <div class="detail-block">
-                <h2 class="detail-block-title">Care Guide</h2>
+                <h2 class="detail-block-title">Made In Korea</h2>
                 <div class="care-box">${escapeHtml(product.care)}</div>
               </div>
             </div>
@@ -513,29 +439,70 @@
     });
 
     let currentImg = product.image;
+    let currentIdx = 0;
     const mainImg = document.getElementById('detailMainImg');
-    document.querySelectorAll('.detail-thumb').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const idx = Number(btn.dataset.idx);
-        currentImg = product.images[idx];
-        if (mainImg) mainImg.src = currentImg;
-        document.querySelectorAll('.detail-thumb').forEach((b) => b.classList.toggle('is-active', b === btn));
-      });
+    const thumbs = document.querySelectorAll('.detail-thumb');
+    const imageList = (product.images && product.images.length) ? product.images : [product.image];
+
+    function showImage(idx) {
+      currentIdx = (idx + imageList.length) % imageList.length;
+      currentImg = imageList[currentIdx];
+      if (mainImg) mainImg.src = currentImg;
+      thumbs.forEach((b, i) => b.classList.toggle('is-active', i === currentIdx));
+    }
+
+    thumbs.forEach((btn) => {
+      btn.addEventListener('click', () => showImage(Number(btn.dataset.idx)));
     });
+
     const zoomTrigger = document.getElementById('detailZoomTrigger');
     if (zoomTrigger) {
+      let swiped = false;
       const openZoom = () => {
         lightboxImg.src = currentImg;
         lightboxImg.alt = product.name;
         lightboxEl.classList.add('is-open');
       };
-      zoomTrigger.addEventListener('click', openZoom);
+      zoomTrigger.addEventListener('click', () => {
+        if (swiped) {
+          swiped = false;
+          return;
+        }
+        openZoom();
+      });
       zoomTrigger.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           openZoom();
+        } else if (e.key === 'ArrowRight') {
+          showImage(currentIdx + 1);
+        } else if (e.key === 'ArrowLeft') {
+          showImage(currentIdx - 1);
         }
       });
+
+      // 옆으로 넘기기 (터치 스와이프 / 마우스 드래그)
+      if (imageList.length > 1) {
+        let startX = null;
+        let startY = null;
+        zoomTrigger.addEventListener('pointerdown', (e) => {
+          startX = e.clientX;
+          startY = e.clientY;
+          swiped = false;
+        });
+        zoomTrigger.addEventListener('pointerup', (e) => {
+          if (startX === null) return;
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          startX = null;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+            swiped = true;
+            showImage(dx < 0 ? currentIdx + 1 : currentIdx - 1);
+          }
+        });
+        zoomTrigger.addEventListener('pointercancel', () => { startX = null; });
+        zoomTrigger.addEventListener('dragstart', (e) => e.preventDefault());
+      }
     }
   }
 

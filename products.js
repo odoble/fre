@@ -39,14 +39,12 @@ window.PRODUCTS = [
       '하단 고밀도 실리콘 패드로 안정적인 거치'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LT-01' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 140 × H 255 mm' },
       { label: '무게', value: '680 g' },
       { label: '소재', value: '아노다이징 알루미늄, 폴리카보네이트 디퓨저' },
-      { label: '광원 사양', value: 'LED 3.5W · 2700K (Warm White)' },
-      { label: '구성품', value: '램프 본체, 패브릭 USB-C 케이블, 제품 보증서' }
     ],
-    care: '부드러운 마른 극세사 천으로 먼지를 닦아주세요. 물 세척이나 연마성 세제 사용은 표면 아노다이징 코팅을 손상시킬 수 있습니다.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'arc-desk-light',
@@ -73,14 +71,12 @@ window.PRODUCTS = [
       '로터리 노브 방식의 무단 밝기 조절'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LT-02' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 420 × D 150 × H 410 mm' },
       { label: '무게', value: '1,420 g' },
       { label: '소재', value: '브러시드 스테인리스 스틸, 아크릴 광확산판' },
-      { label: '광원 사양', value: 'LED 8W · 3000K / 4000K 듀얼' },
-      { label: '구성품', value: '데스크 라이트 본체, 전용 전원 어댑터' }
     ],
-    care: '스틸 결 방향을 따라 부드러운 천으로 닦아 관리해 주세요. 힌지 부위에 과도한 힘을 가하지 않도록 주의해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'glow-ambient-orb',
@@ -107,14 +103,12 @@ window.PRODUCTS = [
       '전선 노출을 최소화한 히든 케이블 홈 베이스'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LT-03' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 180 × H 192 mm' },
       { label: '무게', value: '940 g' },
       { label: '소재', value: '핸드블로운 오팔 글라스, 아노다이징 알루미늄' },
-      { label: '광원 사양', value: 'LED 4W · 2400K (Sunset Warm)' },
-      { label: '구성품', value: '글라스 오브, 링 베이스, 인라인 디머 코드' }
     ],
-    care: '유리 구체는 분리 후 중성세제를 희석한 물로 가볍게 세척한 뒤 물기를 완전히 제거하여 결합해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'sonic-one-speaker',
@@ -141,14 +135,13 @@ window.PRODUCTS = [
       '1회 충전 최대 18시간 연속 재생'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-AT-04' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 112 × H 168 mm' },
       { label: '무게', value: '890 g' },
       { label: '소재', value: '어쿠스틱 우븐 패브릭, 아메리칸 월넛, 알루미늄' },
       { label: '출력 / 연결', value: '20W RMS · Bluetooth 5.3 / USB-C 오디오' },
-      { label: '구성품', value: '스피커 본체, USB-C 케이블, 퀵 가이드' }
     ],
-    care: '패브릭 표면의 먼지는 테이프 클리너나 부드러운 브러시로 제거하고, 월넛 상판은 직사광선과 습기를 피해 보관해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'chrono-desk-timer',
@@ -175,14 +168,13 @@ window.PRODUCTS = [
       '마그네틱 후면 부착 및 데스크 15도 틸트 거치 겸용'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-AT-05' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 78 × D 32 mm' },
       { label: '무게', value: '245 g' },
       { label: '소재', value: 'SUS304 브러시드 스테인리스 스틸, 강화유리' },
       { label: '전원', value: '내장 리튬 배터리 (USB-C 충전, 대기 4개월)' },
-      { label: '구성품', value: '타이머 본체, 충전 케이블, 전용 파우치' }
     ],
-    care: '자석 부착 기능이 있으므로 정밀 시계나 마그네틱 카드와 직접 맞닿지 않도록 보관해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'magstand-aluminum-dock',
@@ -209,14 +201,13 @@ window.PRODUCTS = [
       '발열 제어를 위한 패시브 알루미늄 히트싱크 설계'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-AT-06' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 92 × D 98 × H 138 mm' },
       { label: '무게', value: '410 g' },
       { label: '소재', value: '6061 알루미늄 합금, 마이크로 스웨이드 패드' },
       { label: '입력 / 출력', value: 'USB-C PD 20W 이상 / 무선 15W Max' },
-      { label: '구성품', value: '마그네틱 독 본체, 브레이드 C-to-C 케이블 (1.5m)' }
     ],
-    care: '스웨이드 충전 면은 마른 솔이나 부드러운 천으로 가볍게 털어내어 청결을 유지해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'solid-brass-pen',
@@ -243,14 +234,13 @@ window.PRODUCTS = [
       '컨버터 및 국제 표준 규격 카트리지 겸용'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-DK-07' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 10.5 × L 136 mm' },
       { label: '무게', value: '48 g (캡 포함)' },
       { label: '소재', value: 'C36000 솔리드 브라스, 스테인리스 스틸 닙' },
       { label: '펜촉 굵기', value: 'EF (0.38mm) / F (0.5mm)' },
-      { label: '구성품', value: '만년필 본체, 트위스트 컨버터, 블랙 카트리지 2ea, 전용 케이스' }
     ],
-    care: '원래의 광택을 되찾고 싶을 때는 황동 전용 폴리싱 천으로 가볍게 닦아주세요. 장기간 미사용 시 잉크를 세척해 보관하세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'atelier-valet-tray',
@@ -278,14 +268,12 @@ window.PRODUCTS = [
       '수납 구획에 맞춰 조합 가능한 모듈형 비율'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-DK-08' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 220 × D 130 × H 22 mm' },
       { label: '무게', value: '195 g' },
       { label: '소재', value: '베지터블 태닝 카우하이드, 에코 스웨이드' },
-      { label: '원산지', value: '가죽: 이탈리아 / 성형 및 마감: 대한민국' },
-      { label: '구성품', value: '트레이 본체, 코튼 더스트 백' }
     ],
-    care: '물기가 닿았을 경우 마른 천으로 눌러 닦고 통풍이 잘되는 그늘에서 건조하세요. 가죽 전용 밤으로 가끔 보습해 주면 윤기가 살아납니다.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'mono-analog-clock',
@@ -312,14 +300,13 @@ window.PRODUCTS = [
       '일체형 알루미늄 하우징과 5도 상향 기울기 설계'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-DK-09' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 105 × D 46 × H 105 mm' },
       { label: '무게', value: '340 g' },
       { label: '소재', value: '알루미늄 합금, 미네랄 글라스' },
       { label: '전원', value: 'AA 건전지 1개 (약 1년 사용)' },
-      { label: '구성품', value: '탁상시계 본체, 테스트용 AA 건전지' }
     ],
-    care: '알카라인 건전지 사용을 권장하며, 오랜 기간 사용하지 않을 경우 누액 방지를 위해 건전지를 분리해 두세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'stoneware-pour-mug',
@@ -346,14 +333,13 @@ window.PRODUCTS = [
       '동일 톤의 세라믹 코스터 1매 포함 구성'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LV-10' },
+      { label: '원산지', value: '한국' },
       { label: '크기 / 용량', value: 'Ø 86 × H 92 mm · 320 ml' },
       { label: '무게', value: '310 g (머그 기준)' },
       { label: '소재', value: '국내산 정제 백토 & 철분 혼합 스톤웨어' },
       { label: '제작 방식', value: '물레 성형 및 핸드 글레이징' },
-      { label: '구성품', value: '머그 1ea, 세라믹 코스터 1ea' }
     ],
-    care: '수작업 도자기 특성상 유약의 흐름이나 작은 철분 점의 위치가 제품마다 조금씩 다를 수 있으며 이는 자연스러운 공정 특징입니다.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'pure-glass-carafe',
@@ -380,14 +366,13 @@ window.PRODUCTS = [
       '가벼운 무게감과 맑고 왜곡 없는 투명도'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LV-11' },
+      { label: '원산지', value: '한국' },
       { label: '크기 / 용량', value: 'Ø 88 × H 235 mm · 카라페 800 ml / 컵 220 ml' },
       { label: '무게', value: '290 g (세트 총합)' },
       { label: '소재', value: '3.3 보로실리케이트 내열 유리' },
       { label: '내열 범위', value: '-20℃ ~ 150℃ (식기세척기 상단 사용 가능)' },
-      { label: '구성품', value: '유리 카라페 1ea, 리드 텀블러 1ea' }
     ],
-    care: '얇은 유리 벽면을 가지고 있으므로 세척 시 부드러운 스펀지를 사용하고 급격한 물리적 충격을 피해주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'basalt-incense-holder',
@@ -414,14 +399,13 @@ window.PRODUCTS = [
       '바닥면 코르크 패드 부착으로 테이블 스크래치 방지'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LV-12' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 240 × D 55 × H 18 mm' },
       { label: '무게', value: '520 g' },
       { label: '소재', value: '천연 현무암(Basalt), 솔리드 브라스' },
       { label: '호환 스틱', value: '직경 1.5~3.0 mm 인센스 스틱' },
-      { label: '구성품', value: '현무암 트레이, 분리형 황동 홀더, 샘플 인센스 3ea' }
     ],
-    care: '사용 후 트레이의 재를 털어내고 물로 가볍게 헹군 뒤 건조하세요. 황동 홀더의 그을음은 부드러운 천으로 닦아낼 수 있습니다.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'halo-wall-sconce',
@@ -448,14 +432,12 @@ window.PRODUCTS = [
       '중앙 브라스 포인트 볼트 디테일'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LT-13' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 260 × D 58 mm' },
       { label: '무게', value: '1,180 g' },
       { label: '소재', value: '아노다이징 알루미늄, 솔리드 브라스, 폴리카보네이트' },
-      { label: '광원 사양', value: 'LED 12W · 2700K (Warm Dim)' },
-      { label: '구성품', value: '월 스콘스 본체, 월 브라켓, 고정 앵커 세트' }
     ],
-    care: '전원을 차단한 상태에서 부드러운 마른 천으로 표면 먼지를 닦아내세요. 내부 LED 확산판은 분해하지 마세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'prisma-pendant-light',
@@ -482,14 +464,12 @@ window.PRODUCTS = [
       '표준 E26 소켓 적용으로 원하는 색온도 전구 교체 용이'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LT-14' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 156 × H 320 mm (코드 최대 1,800 mm)' },
       { label: '무게', value: '1,350 g' },
       { label: '소재', value: '플루티드 유리, 솔리드 브라스, 직조 패브릭 코드' },
-      { label: '권장 광원', value: 'E26 LED 6W · 2700K (전구 포함)' },
-      { label: '구성품', value: '펜던트 본체, 천장 캐노피, LED 전구 1ea' }
     ],
-    care: '유리 쉐이드는 전원을 끄고 완전히 식은 뒤 분리하여 중성세제로 닦고 물기를 완전히 말려 장착해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'pulse-dac-amp',
@@ -516,14 +496,13 @@ window.PRODUCTS = [
       'USB-C / 옵티컬(Optical) / 동축(Coaxial) 디지털 입력 및 프리앰프 출력'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-AT-15' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 188 × D 136 × H 48 mm' },
       { label: '무게', value: '1,120 g' },
       { label: '소재', value: '6061 CNC 아노다이징 알루미늄' },
       { label: '출력 사양', value: '최대 1,800 mW @ 32Ω (4.4mm Balanced)' },
-      { label: '구성품', value: 'DAC 앰프 본체, DC 전원 어댑터, USB-C 데이터 케이블' }
     ],
-    care: '열 방출을 위해 기기 상단에 다른 물건을 올려두지 말고 통풍이 원활한 책상 위에 배치해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'nimbus-ambient-dock',
@@ -550,14 +529,13 @@ window.PRODUCTS = [
       '케이블 1개로 깔끔한 데스크 셋업 완성'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-AT-16' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 236 × D 98 × H 14 mm' },
       { label: '무게', value: '395 g' },
       { label: '소재', value: '벨기에산 직조 린넨 패브릭, 알루미늄 합금, 실리콘' },
       { label: '입력 / 출력', value: 'USB-C PD 35W 이상 / 총 25W 무선 출력' },
-      { label: '구성품', value: '충전 스테이션 본체, 35W PD 어댑터, 브레이드 케이블' }
     ],
-    care: '패브릭 표면의 오염은 마른 극세사 천으로 가볍게 닦아주시고 액체류가 스며들지 않도록 주의하세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'monolith-pen-stand',
@@ -584,14 +562,13 @@ window.PRODUCTS = [
       '솔리드 브라스 만년필(MA-DK-07)과 완벽한 비례 매칭'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-DK-17' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 56 × H 48 mm' },
       { label: '무게', value: '580 g' },
       { label: '소재', value: 'SUS304 솔리드 스테인리스 스틸, 메리노 울 펠트, 코르크' },
       { label: '홀 각도 / 내경', value: '15° 기울기 · Ø 14 mm' },
-      { label: '구성품', value: '스틸 펜 스탠드 본체, 여분 울 펠트 인서트 1ea' }
     ],
-    care: '지문 자국이 남을 경우 부드러운 마른 천으로 결을 따라 닦아주세요. 내부 펠트 인서트는 핀셋으로 분리 교체가 가능합니다.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'folio-archival-notebook',
@@ -618,14 +595,13 @@ window.PRODUCTS = [
       '내구성 높은 북클로스 하드커버 및 가름끈·인덱스 스티커 포함'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-DK-18' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 148 × H 210 × D 17 mm (A5)' },
       { label: '무게', value: '420 g' },
       { label: '소재', value: '아카이벌 북클로스, 120gsm 코튼 혼방 내추럴 페이퍼' },
       { label: '페이지 / 레이아웃', value: '192p · 5mm 도트 그리드' },
-      { label: '구성품', value: '노트북 본체, 아카이브 라벨 스티커 2매' }
     ],
-    care: '직사광선이나 습기가 많은 장소를 피해 보관하시면 내지 변색 없이 기록을 오래 유지할 수 있습니다.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'terra-fluted-vase',
@@ -652,14 +628,13 @@ window.PRODUCTS = [
       '선반·식탁·콘솔 어디서나 안정적인 저중심 베이스'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LV-19' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 146 × H 254 mm (입구 내경 Ø 52 mm)' },
       { label: '무게', value: '860 g' },
       { label: '소재', value: '스톤웨어 세라믹 (내부 투명 방수 유약)' },
       { label: '제작 방식', value: '슬립 캐스팅 및 핸드 트리밍' },
-      { label: '구성품', value: '화병 본체, 바닥 보호 펠트 패드' }
     ],
-    care: '내부는 물로 헹궈 세척하고 외부 무광 표면은 부드러운 스펀지로 가볍게 닦아주세요. 거친 수세미 사용은 피해주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'kanso-cast-bookend',
@@ -686,14 +661,13 @@ window.PRODUCTS = [
       '대형 화보집·LP 레코드까지 지지하는 총 2.7kg 고중량 설계'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-LV-20' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 86 × D 92 × H 158 mm (1ea 기준)' },
       { label: '무게', value: '1,350 g × 2ea (총 2,700 g)' },
       { label: '소재', value: '파우더 코팅 주철(Cast Iron), 황동 라인, 실리콘 패드' },
       { label: '마감', value: '매트 샌드블라스트 파우더 코팅' },
-      { label: '구성품', value: '북엔드 1쌍 (2ea)' }
     ],
-    care: '물기가 남아있으면 부식의 원인이 될 수 있으므로 마른 천으로 먼지만 가볍게 털어내며 관리해 주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'silk-satin-scrunchie',
@@ -721,14 +695,13 @@ window.PRODUCTS = [
       '세탁 후에도 형태가 쉽게 변하지 않는 봉제 마감'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-HR-21' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'Ø 110 × 두께 35 mm' },
       { label: '무게', value: '12 g' },
       { label: '소재', value: '폴리에스터 새틴, 고탄성 고무 밴드' },
       { label: '제작 방식', value: '핸드 소잉 및 밴드 봉합 마감' },
-      { label: '구성품', value: '스크런치 1ea, 보관용 파우치' }
     ],
-    care: '미온수에 중성세제로 가볍게 손세탁한 뒤 그늘에서 말려주세요. 비틀어 짜거나 고온 건조는 피해주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   },
   {
     id: 'brass-arc-hair-clip',
@@ -755,13 +728,12 @@ window.PRODUCTS = [
       '업스타일·하프업·사이드 고정 등 다양한 연출 지원'
     ],
     specs: [
-      { label: '모델 코드', value: 'MA-HR-22' },
+      { label: '원산지', value: '한국' },
       { label: '크기', value: 'W 95 × D 28 × H 52 mm' },
       { label: '무게', value: '28 g' },
       { label: '소재', value: '황동(Brass), 스테인리스 스프링' },
       { label: '마감', value: '새틴 브러시드 + 투명 코팅' },
-      { label: '구성품', value: '헤어 클립 1ea, 케어 클로스' }
     ],
-    care: '사용 후 마른 천으로 가볍게 닦아 보관해 주세요. 땀이나 물기가 남으면 변색될 수 있으니 바로 닦아주시고, 연마제 사용은 피해주세요.'
+    care: '바글바글이 한국에서 하나하나 정성껏 만들고 꼼꼼하게 검수한 제품입니다.'
   }
 ];

@@ -1311,3 +1311,10 @@ img {
 .detail-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .detail-thumb:hover, .detail-thumb:focus-visible { opacity: 1; }
 .detail-thumb.is-active { opacity: 1; border-color: currentColor; }
+
+/* 사진 옆으로 넘기기 */
+.detail-image-frame {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
