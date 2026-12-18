@@ -1,5 +1,5 @@
 /**
- * MONO ATELIER — Catalog & Product Detail Application
+ * baaglebaagle — Catalog & Product Detail Application
  * Hash-based client-side routing for instant browsing with zero dependencies.
  */
 
@@ -94,7 +94,7 @@
 
   function renderCatalogPage() {
     updateHeaderNav(state.category === 'all' ? 'catalog' : state.category);
-    document.title = 'MONO ATELIER — 제품 아카이브 카탈로그';
+    document.title = 'baaglebaagle — 제품 아카이브 카탈로그';
 
     const filtered = getFilteredProducts();
     const tabsHtml = categories
@@ -139,7 +139,7 @@
             <div class="hero-eyebrow">2026 PRODUCT ARCHIVE</div>
             <h1 class="hero-title">사물의 비례와 물성을 기록하는<br />디자인 오브제 컬렉션</h1>
             <p class="hero-desc">
-              조명부터 오디오, 데스크 툴, 리빙 오브제까지. 모노 아틀리에의 모든 제품은 불필요한 장식을 덜어내고
+              조명부터 오디오, 데스크 툴, 리빙 오브제까지. baaglebaagle의 모든 제품은 불필요한 장식을 덜어내고
               오래도록 곁에 둘 수 있는 소재와 정직한 디테일에 집중했습니다. 각 제품을 클릭해 상세 사양과 디자인 스토리를 확인하세요.
             </p>
             <div class="hero-actions">
@@ -364,7 +364,7 @@
       .slice(0, 3);
 
     updateHeaderNav(product.category);
-    document.title = `${product.name} — MONO ATELIER`;
+    document.title = `${product.name} — baaglebaagle`;
 
     const finishesHtml = product.finishes
       .map(

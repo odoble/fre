@@ -1,5 +1,5 @@
 /**
- * MONO ATELIER — Product Catalog Data (22 Objects)
+ * baaglebaagle — Product Catalog Data (22 Objects)
  * Pure exhibition / showcase catalog (no pricing or e-commerce fields).
  */
 
